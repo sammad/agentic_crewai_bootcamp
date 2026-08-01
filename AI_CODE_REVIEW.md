@@ -1,8 +1,4 @@
-# AI Code Review
-
-## Overall Rating
-
-8.5/10
+# CrewAI Review
 
 ## Strengths
 - Crew AI framework provides completely abstracted platform to create agentic flow
